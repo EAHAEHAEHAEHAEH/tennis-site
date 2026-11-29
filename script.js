@@ -33,6 +33,7 @@ function disableEditing() {
     });
     edit.textContent = "Редактировать таблицу"
     saveTable();
+    sortTable();
 };
 async function saveTable() {
     const rows = []; 
@@ -55,7 +56,8 @@ async function saveTable() {
         console.error("ОШИБКА:", error);
         alert("Ошибка! Смотри консоль.");
     }
-}
+    sortTable();
+};
 window.addEventListener("DOMContentLoaded", async function () {
     const { doc, getDoc } = window.firebaseFns; 
     const tbody = document.querySelector("#table tbody"); 
@@ -89,3 +91,16 @@ window.addEventListener("DOMContentLoaded", async function () {
         console.error("Ошибка загрузки:", error);
     }
 });
+function sortTable() {
+    const tbody = document.querySelector("#table tbody");
+    const rows = Array.from(tbody.querySelectorAll("tr"));
+
+    rows.sort((a,b) => {
+        const volA = Number(a.children[1].textContent) || 0;
+        const volB = Number(b.children[1].textContent) || 0;
+        return volB - volA;
+    });
+
+    tbody.innerHTML = "";
+    rows.forEach(row => tbody.appendChild(row));
+};
