@@ -43,14 +43,10 @@ async function saveTable() {
         });
         
         if (cells.length > 0) {
-            // Соединяем ячейки через вертикальную черту. 
-            // Например: "Анна|10"
             rows.push(cells.join("|")); 
         }
     });
-    
-    console.log("ОТПРАВЛЯЮ В FIREBASE:", rows);
-    
+        
     try {
         const { doc, setDoc } = window.firebaseFns;
         await setDoc(doc(window.db, "tables", "main"), { rows: rows });

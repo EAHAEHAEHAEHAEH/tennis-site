@@ -1,10 +1,10 @@
 body{
-    background-color: aliceblue;
+    background-color: white;
 }
 h1{
     background-color: black;
     text-align: center;
-    color: aliceblue;
+    color: white;
     font-size: 12cap;
 }
 .menu{
@@ -34,4 +34,32 @@ table{
     margin: 0 auto;
     transform-origin: center;
     transform: scale(1.5);
+}
+.exitEDIT{
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    right: 210px;
+    top: 70px;
+}
+.EDIT{
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    left: 200px;
+}
+.exit{
+    display: inline;
+    position: relative;
+    left: 700px;
+    top: 30px;
+    font-size: 2rcap;
+    text-decoration: none;
+    color: black;
+}
+button{
+    border: 16px;
+    border-color: black;
+    position: relative;
+    top: 52px;
 }
