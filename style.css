@@ -34,6 +34,7 @@ table{
     margin: 0 auto;
     transform-origin: center;
     transform: scale(1.5);
+    text-align: center;
 }
 .exitEDIT{
     display: block;
