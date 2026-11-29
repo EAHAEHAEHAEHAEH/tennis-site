@@ -90,6 +90,7 @@ window.addEventListener("DOMContentLoaded", async function () {
     } catch (error) {
         console.error("Ошибка загрузки:", error);
     }
+    sortTable();
 });
 function sortTable() {
     const tbody = document.querySelector("#table tbody");
