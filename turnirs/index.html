@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Турниры</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <h1 class="turnirs">ТУРНИРЫ</h1>
+    <table class="table" id="table">
+        <thead>
+            <tr class="up">
+                <th>Имя</th>
+                <th>Количество Побед</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Игрок 1</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 2</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 3</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 4</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 5</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 6</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 7</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 8</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Игрок 9</td>
+                <td>0</td>
+            </tr>
+        </tbody>
+    </table>
+    <button id="exit">Выйти из режима редактирования</button>
+    <button id="edit">Редактировать Таблицу</button>
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+        import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+        const firebaseConfig = {
+            apiKey: "AIzaSyAGpc0lybeG0o2G0LJkY0n_lnSgzv5PSQU",
+            authDomain: "tennis-turnirs.firebaseapp.com",
+            projectId: "tennis-turnirs",
+            storageBucket: "tennis-turnirs.firebasestorage.app",
+            messagingSenderId: "1038519242073",
+            appId: "1:1038519242073:web:7886659d71efa4ff3bd048",
+            measurementId: "G-0T6K7EK0J1"
+        };
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        window.db = db;
+        window.firebaseFns = { doc, setDoc, getDoc };
+    </script>
+    <script src="../script.js"></script>
+</body>
+</html>
